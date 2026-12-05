@@ -1,34 +1,16 @@
 {
   "source": "Official USGS instantaneous values",
-  "retrieved_at_utc": "2026-12-05T11:02:02.459345+00:00",
-  "latest_matched_at_utc": "2026-12-05T10:00:00Z",
-  "latest_matched_at_mountain": "2026-12-05T03:00:00-07:00",
-  "matched_age_minutes": 62.0,
+  "retrieved_at_utc": "2026-12-05T11:58:49.185968+00:00",
+  "latest_matched_at_utc": "2026-12-05T11:00:00Z",
+  "latest_matched_at_mountain": "2026-12-05T04:00:00-07:00",
+  "matched_age_minutes": 58.8,
   "latest": {
-    "timestamp_utc": "2026-12-05T10:00:00Z",
-    "dalton_cfs": 89.0,
-    "rio_mora_cfs": 24.8,
-    "cowles_estimated_cfs": 64.2
+    "timestamp_utc": "2026-12-05T11:00:00Z",
+    "dalton_cfs": 87.3,
+    "rio_mora_cfs": 24.2,
+    "cowles_estimated_cfs": 63.1
   },
   "matched_discharge": [
-    {
-      "timestamp_utc": "2026-11-28T11:15:00Z",
-      "dalton_cfs": 108.0,
-      "rio_mora_cfs": 31.4,
-      "cowles_estimated_cfs": 76.6
-    },
-    {
-      "timestamp_utc": "2026-11-28T11:30:00Z",
-      "dalton_cfs": 105.0,
-      "rio_mora_cfs": 31.4,
-      "cowles_estimated_cfs": 73.6
-    },
-    {
-      "timestamp_utc": "2026-11-28T11:45:00Z",
-      "dalton_cfs": 108.0,
-      "rio_mora_cfs": 31.4,
-      "cowles_estimated_cfs": 76.6
-    },
     {
       "timestamp_utc": "2026-11-28T12:00:00Z",
       "dalton_cfs": 108.0,
@@ -4018,6 +4000,30 @@
       "dalton_cfs": 89.0,
       "rio_mora_cfs": 24.8,
       "cowles_estimated_cfs": 64.2
+    },
+    {
+      "timestamp_utc": "2026-12-05T10:15:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 24.8,
+      "cowles_estimated_cfs": 62.5
+    },
+    {
+      "timestamp_utc": "2026-12-05T10:30:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 24.8,
+      "cowles_estimated_cfs": 62.5
+    },
+    {
+      "timestamp_utc": "2026-12-05T10:45:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 24.8,
+      "cowles_estimated_cfs": 60.7
+    },
+    {
+      "timestamp_utc": "2026-12-05T11:00:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 24.2,
+      "cowles_estimated_cfs": 63.1
     }
   ],
   "station_ids": {
