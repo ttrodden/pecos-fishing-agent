@@ -1,592 +1,16 @@
 {
   "source": "Official USGS instantaneous values",
-  "retrieved_at_utc": "2026-12-09T11:48:51.561948+00:00",
-  "latest_matched_at_utc": "2026-12-09T11:00:00Z",
-  "latest_matched_at_mountain": "2026-12-09T04:00:00-07:00",
-  "matched_age_minutes": 48.9,
+  "retrieved_at_utc": "2026-12-10T11:53:16.954923+00:00",
+  "latest_matched_at_utc": "2026-12-10T11:00:00Z",
+  "latest_matched_at_mountain": "2026-12-10T04:00:00-07:00",
+  "matched_age_minutes": 53.3,
   "latest": {
-    "timestamp_utc": "2026-12-09T11:00:00Z",
-    "dalton_cfs": 56.2,
-    "rio_mora_cfs": 86.3,
-    "cowles_estimated_cfs": -30.1
+    "timestamp_utc": "2026-12-10T11:00:00Z",
+    "dalton_cfs": 70.7,
+    "rio_mora_cfs": 157.0,
+    "cowles_estimated_cfs": -86.3
   },
   "matched_discharge": [
-    {
-      "timestamp_utc": "2026-12-02T12:00:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 63.6
-    },
-    {
-      "timestamp_utc": "2026-12-02T12:15:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 66.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T12:30:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 66.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T12:45:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 65.4
-    },
-    {
-      "timestamp_utc": "2026-12-02T13:00:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 66.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T13:15:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 64.2
-    },
-    {
-      "timestamp_utc": "2026-12-02T13:30:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 63.6
-    },
-    {
-      "timestamp_utc": "2026-12-02T13:45:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 64.2
-    },
-    {
-      "timestamp_utc": "2026-12-02T14:00:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 62.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T14:15:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 62.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T14:30:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 24.2,
-      "cowles_estimated_cfs": 63.1
-    },
-    {
-      "timestamp_utc": "2026-12-02T14:45:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 62.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T15:00:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 62.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T15:15:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T15:30:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T15:45:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T16:00:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T16:15:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T16:30:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 24.8,
-      "cowles_estimated_cfs": 60.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T16:45:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 60.1
-    },
-    {
-      "timestamp_utc": "2026-12-02T17:00:00Z",
-      "dalton_cfs": 85.5,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 60.1
-    },
-    {
-      "timestamp_utc": "2026-12-02T17:15:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 25.4,
-      "cowles_estimated_cfs": 61.9
-    },
-    {
-      "timestamp_utc": "2026-12-02T17:30:00Z",
-      "dalton_cfs": 87.3,
-      "rio_mora_cfs": 26.0,
-      "cowles_estimated_cfs": 61.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T17:45:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 26.0,
-      "cowles_estimated_cfs": 63.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T18:00:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 26.7,
-      "cowles_estimated_cfs": 62.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T18:15:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 26.7,
-      "cowles_estimated_cfs": 62.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T18:30:00Z",
-      "dalton_cfs": 89.0,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 61.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T18:45:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 62.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T19:00:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 62.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T19:15:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 62.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T19:30:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 64.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T19:45:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 68.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T20:00:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 68.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T20:15:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 65.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T20:30:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T20:45:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 65.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T21:00:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 69.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T21:15:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-02T21:30:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 69.5
-    },
-    {
-      "timestamp_utc": "2026-12-02T21:45:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T22:00:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T22:15:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T22:30:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T22:45:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-02T23:00:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 66.3
-    },
-    {
-      "timestamp_utc": "2026-12-02T23:15:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T23:30:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-02T23:45:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 66.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T00:00:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 68.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T00:15:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 68.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T00:30:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 68.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T00:45:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 70.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T01:00:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 70.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T01:15:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 70.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T01:30:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 30.0,
-      "cowles_estimated_cfs": 70.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T01:45:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T02:00:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 70.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T02:15:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T02:30:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T02:45:00Z",
-      "dalton_cfs": 100.0,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 70.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T03:00:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T03:15:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T03:30:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T03:45:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T04:00:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 68.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T04:15:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T04:30:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T04:45:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 69.5
-    },
-    {
-      "timestamp_utc": "2026-12-03T05:00:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 29.3,
-      "cowles_estimated_cfs": 67.0
-    },
-    {
-      "timestamp_utc": "2026-12-03T05:15:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T05:30:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T05:45:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 65.8
-    },
-    {
-      "timestamp_utc": "2026-12-03T06:00:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.6,
-      "cowles_estimated_cfs": 67.7
-    },
-    {
-      "timestamp_utc": "2026-12-03T06:15:00Z",
-      "dalton_cfs": 98.1,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 70.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T06:30:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 68.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T06:45:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 66.4
-    },
-    {
-      "timestamp_utc": "2026-12-03T07:00:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 66.4
-    },
-    {
-      "timestamp_utc": "2026-12-03T07:15:00Z",
-      "dalton_cfs": 96.3,
-      "rio_mora_cfs": 28.0,
-      "cowles_estimated_cfs": 68.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T07:30:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T07:45:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T08:00:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T08:15:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T08:30:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T08:45:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T09:00:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T09:15:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T09:30:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T09:45:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T10:00:00Z",
-      "dalton_cfs": 94.4,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 67.1
-    },
-    {
-      "timestamp_utc": "2026-12-03T10:15:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T10:30:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T10:45:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T11:00:00Z",
-      "dalton_cfs": 90.8,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 63.5
-    },
-    {
-      "timestamp_utc": "2026-12-03T11:15:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T11:30:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
-    {
-      "timestamp_utc": "2026-12-03T11:45:00Z",
-      "dalton_cfs": 92.6,
-      "rio_mora_cfs": 27.3,
-      "cowles_estimated_cfs": 65.3
-    },
     {
       "timestamp_utc": "2026-12-03T12:00:00Z",
       "dalton_cfs": 92.6,
@@ -4024,6 +3448,582 @@
       "dalton_cfs": 56.2,
       "rio_mora_cfs": 86.3,
       "cowles_estimated_cfs": -30.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T11:15:00Z",
+      "dalton_cfs": 56.2,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -30.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T11:30:00Z",
+      "dalton_cfs": 56.2,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -30.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T11:45:00Z",
+      "dalton_cfs": 54.8,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -31.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:00:00Z",
+      "dalton_cfs": 53.5,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -32.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:15:00Z",
+      "dalton_cfs": 53.5,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -32.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:30:00Z",
+      "dalton_cfs": 52.2,
+      "rio_mora_cfs": 87.6,
+      "cowles_estimated_cfs": -35.4
+    },
+    {
+      "timestamp_utc": "2026-12-09T12:45:00Z",
+      "dalton_cfs": 52.2,
+      "rio_mora_cfs": 86.3,
+      "cowles_estimated_cfs": -34.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T13:00:00Z",
+      "dalton_cfs": 52.2,
+      "rio_mora_cfs": 87.6,
+      "cowles_estimated_cfs": -35.4
+    },
+    {
+      "timestamp_utc": "2026-12-09T13:15:00Z",
+      "dalton_cfs": 50.9,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -38.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T13:30:00Z",
+      "dalton_cfs": 50.9,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -38.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T13:45:00Z",
+      "dalton_cfs": 50.9,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -38.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T14:00:00Z",
+      "dalton_cfs": 50.9,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -38.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T14:15:00Z",
+      "dalton_cfs": 49.6,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -39.4
+    },
+    {
+      "timestamp_utc": "2026-12-09T14:30:00Z",
+      "dalton_cfs": 50.9,
+      "rio_mora_cfs": 89.0,
+      "cowles_estimated_cfs": -38.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T14:45:00Z",
+      "dalton_cfs": 49.6,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -40.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:00:00Z",
+      "dalton_cfs": 49.6,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -40.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:15:00Z",
+      "dalton_cfs": 48.3,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -42.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:30:00Z",
+      "dalton_cfs": 48.3,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -42.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:45:00Z",
+      "dalton_cfs": 48.3,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -42.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T16:00:00Z",
+      "dalton_cfs": 45.9,
+      "rio_mora_cfs": 90.4,
+      "cowles_estimated_cfs": -44.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T16:15:00Z",
+      "dalton_cfs": 45.9,
+      "rio_mora_cfs": 91.9,
+      "cowles_estimated_cfs": -46.0
+    },
+    {
+      "timestamp_utc": "2026-12-09T16:30:00Z",
+      "dalton_cfs": 44.7,
+      "rio_mora_cfs": 91.9,
+      "cowles_estimated_cfs": -47.2
+    },
+    {
+      "timestamp_utc": "2026-12-09T16:45:00Z",
+      "dalton_cfs": 45.9,
+      "rio_mora_cfs": 91.9,
+      "cowles_estimated_cfs": -46.0
+    },
+    {
+      "timestamp_utc": "2026-12-09T17:00:00Z",
+      "dalton_cfs": 44.7,
+      "rio_mora_cfs": 91.9,
+      "cowles_estimated_cfs": -47.2
+    },
+    {
+      "timestamp_utc": "2026-12-09T17:15:00Z",
+      "dalton_cfs": 42.3,
+      "rio_mora_cfs": 91.9,
+      "cowles_estimated_cfs": -49.6
+    },
+    {
+      "timestamp_utc": "2026-12-09T17:30:00Z",
+      "dalton_cfs": 40.0,
+      "rio_mora_cfs": 93.3,
+      "cowles_estimated_cfs": -53.3
+    },
+    {
+      "timestamp_utc": "2026-12-09T17:45:00Z",
+      "dalton_cfs": 38.9,
+      "rio_mora_cfs": 93.3,
+      "cowles_estimated_cfs": -54.4
+    },
+    {
+      "timestamp_utc": "2026-12-09T18:00:00Z",
+      "dalton_cfs": 40.0,
+      "rio_mora_cfs": 94.8,
+      "cowles_estimated_cfs": -54.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T18:15:00Z",
+      "dalton_cfs": 40.0,
+      "rio_mora_cfs": 96.3,
+      "cowles_estimated_cfs": -56.3
+    },
+    {
+      "timestamp_utc": "2026-12-09T18:30:00Z",
+      "dalton_cfs": 43.5,
+      "rio_mora_cfs": 99.3,
+      "cowles_estimated_cfs": -55.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T18:45:00Z",
+      "dalton_cfs": 44.7,
+      "rio_mora_cfs": 101.0,
+      "cowles_estimated_cfs": -56.3
+    },
+    {
+      "timestamp_utc": "2026-12-09T19:00:00Z",
+      "dalton_cfs": 47.1,
+      "rio_mora_cfs": 102.0,
+      "cowles_estimated_cfs": -54.9
+    },
+    {
+      "timestamp_utc": "2026-12-09T19:15:00Z",
+      "dalton_cfs": 49.6,
+      "rio_mora_cfs": 102.0,
+      "cowles_estimated_cfs": -52.4
+    },
+    {
+      "timestamp_utc": "2026-12-09T19:30:00Z",
+      "dalton_cfs": 52.2,
+      "rio_mora_cfs": 104.0,
+      "cowles_estimated_cfs": -51.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T19:45:00Z",
+      "dalton_cfs": 53.5,
+      "rio_mora_cfs": 106.0,
+      "cowles_estimated_cfs": -52.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:00:00Z",
+      "dalton_cfs": 56.2,
+      "rio_mora_cfs": 107.0,
+      "cowles_estimated_cfs": -50.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:15:00Z",
+      "dalton_cfs": 56.2,
+      "rio_mora_cfs": 109.0,
+      "cowles_estimated_cfs": -52.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:30:00Z",
+      "dalton_cfs": 57.5,
+      "rio_mora_cfs": 110.0,
+      "cowles_estimated_cfs": -52.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T20:45:00Z",
+      "dalton_cfs": 61.8,
+      "rio_mora_cfs": 112.0,
+      "cowles_estimated_cfs": -50.2
+    },
+    {
+      "timestamp_utc": "2026-12-09T21:00:00Z",
+      "dalton_cfs": 66.2,
+      "rio_mora_cfs": 114.0,
+      "cowles_estimated_cfs": -47.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T21:15:00Z",
+      "dalton_cfs": 69.2,
+      "rio_mora_cfs": 117.0,
+      "cowles_estimated_cfs": -47.8
+    },
+    {
+      "timestamp_utc": "2026-12-09T21:30:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 121.0,
+      "cowles_estimated_cfs": -48.7
+    },
+    {
+      "timestamp_utc": "2026-12-09T21:45:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 124.0,
+      "cowles_estimated_cfs": -51.7
+    },
+    {
+      "timestamp_utc": "2026-12-09T22:00:00Z",
+      "dalton_cfs": 73.9,
+      "rio_mora_cfs": 128.0,
+      "cowles_estimated_cfs": -54.1
+    },
+    {
+      "timestamp_utc": "2026-12-09T22:15:00Z",
+      "dalton_cfs": 75.5,
+      "rio_mora_cfs": 128.0,
+      "cowles_estimated_cfs": -52.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T22:30:00Z",
+      "dalton_cfs": 80.4,
+      "rio_mora_cfs": 130.0,
+      "cowles_estimated_cfs": -49.6
+    },
+    {
+      "timestamp_utc": "2026-12-09T22:45:00Z",
+      "dalton_cfs": 82.1,
+      "rio_mora_cfs": 131.0,
+      "cowles_estimated_cfs": -48.9
+    },
+    {
+      "timestamp_utc": "2026-12-09T23:00:00Z",
+      "dalton_cfs": 82.1,
+      "rio_mora_cfs": 133.0,
+      "cowles_estimated_cfs": -50.9
+    },
+    {
+      "timestamp_utc": "2026-12-09T23:15:00Z",
+      "dalton_cfs": 83.8,
+      "rio_mora_cfs": 133.0,
+      "cowles_estimated_cfs": -49.2
+    },
+    {
+      "timestamp_utc": "2026-12-09T23:30:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 135.0,
+      "cowles_estimated_cfs": -49.5
+    },
+    {
+      "timestamp_utc": "2026-12-09T23:45:00Z",
+      "dalton_cfs": 89.0,
+      "rio_mora_cfs": 139.0,
+      "cowles_estimated_cfs": -50.0
+    },
+    {
+      "timestamp_utc": "2026-12-10T00:00:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 147.0,
+      "cowles_estimated_cfs": -59.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T00:15:00Z",
+      "dalton_cfs": 90.8,
+      "rio_mora_cfs": 155.0,
+      "cowles_estimated_cfs": -64.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T00:30:00Z",
+      "dalton_cfs": 92.6,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -70.4
+    },
+    {
+      "timestamp_utc": "2026-12-10T00:45:00Z",
+      "dalton_cfs": 92.6,
+      "rio_mora_cfs": 166.0,
+      "cowles_estimated_cfs": -73.4
+    },
+    {
+      "timestamp_utc": "2026-12-10T01:00:00Z",
+      "dalton_cfs": 94.4,
+      "rio_mora_cfs": 168.0,
+      "cowles_estimated_cfs": -73.6
+    },
+    {
+      "timestamp_utc": "2026-12-10T01:15:00Z",
+      "dalton_cfs": 96.3,
+      "rio_mora_cfs": 170.0,
+      "cowles_estimated_cfs": -73.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T01:30:00Z",
+      "dalton_cfs": 94.4,
+      "rio_mora_cfs": 170.0,
+      "cowles_estimated_cfs": -75.6
+    },
+    {
+      "timestamp_utc": "2026-12-10T01:45:00Z",
+      "dalton_cfs": 92.6,
+      "rio_mora_cfs": 168.0,
+      "cowles_estimated_cfs": -75.4
+    },
+    {
+      "timestamp_utc": "2026-12-10T02:00:00Z",
+      "dalton_cfs": 94.4,
+      "rio_mora_cfs": 168.0,
+      "cowles_estimated_cfs": -73.6
+    },
+    {
+      "timestamp_utc": "2026-12-10T02:15:00Z",
+      "dalton_cfs": 96.3,
+      "rio_mora_cfs": 166.0,
+      "cowles_estimated_cfs": -69.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T02:30:00Z",
+      "dalton_cfs": 98.1,
+      "rio_mora_cfs": 166.0,
+      "cowles_estimated_cfs": -67.9
+    },
+    {
+      "timestamp_utc": "2026-12-10T02:45:00Z",
+      "dalton_cfs": 98.1,
+      "rio_mora_cfs": 166.0,
+      "cowles_estimated_cfs": -67.9
+    },
+    {
+      "timestamp_utc": "2026-12-10T03:00:00Z",
+      "dalton_cfs": 96.3,
+      "rio_mora_cfs": 166.0,
+      "cowles_estimated_cfs": -69.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T03:15:00Z",
+      "dalton_cfs": 96.3,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -66.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T03:30:00Z",
+      "dalton_cfs": 96.3,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -66.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T03:45:00Z",
+      "dalton_cfs": 94.4,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -68.6
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:00:00Z",
+      "dalton_cfs": 94.4,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -68.6
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:15:00Z",
+      "dalton_cfs": 92.6,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -70.4
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:30:00Z",
+      "dalton_cfs": 90.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -72.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T04:45:00Z",
+      "dalton_cfs": 90.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -72.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T05:00:00Z",
+      "dalton_cfs": 90.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -72.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T05:15:00Z",
+      "dalton_cfs": 89.0,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -74.0
+    },
+    {
+      "timestamp_utc": "2026-12-10T05:30:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -75.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T05:45:00Z",
+      "dalton_cfs": 87.3,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -75.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T06:00:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -77.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T06:15:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -77.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T06:30:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -77.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T06:45:00Z",
+      "dalton_cfs": 85.5,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -77.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T07:00:00Z",
+      "dalton_cfs": 83.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -79.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T07:15:00Z",
+      "dalton_cfs": 82.1,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -80.9
+    },
+    {
+      "timestamp_utc": "2026-12-10T07:30:00Z",
+      "dalton_cfs": 78.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -84.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T07:45:00Z",
+      "dalton_cfs": 78.8,
+      "rio_mora_cfs": 163.0,
+      "cowles_estimated_cfs": -84.2
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:00:00Z",
+      "dalton_cfs": 77.1,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -83.9
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:15:00Z",
+      "dalton_cfs": 77.1,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -83.9
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:30:00Z",
+      "dalton_cfs": 75.5,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -85.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T08:45:00Z",
+      "dalton_cfs": 75.5,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -85.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T09:00:00Z",
+      "dalton_cfs": 75.5,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -85.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T09:15:00Z",
+      "dalton_cfs": 73.9,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -87.1
+    },
+    {
+      "timestamp_utc": "2026-12-10T09:30:00Z",
+      "dalton_cfs": 75.5,
+      "rio_mora_cfs": 159.0,
+      "cowles_estimated_cfs": -83.5
+    },
+    {
+      "timestamp_utc": "2026-12-10T09:45:00Z",
+      "dalton_cfs": 73.9,
+      "rio_mora_cfs": 159.0,
+      "cowles_estimated_cfs": -85.1
+    },
+    {
+      "timestamp_utc": "2026-12-10T10:00:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 159.0,
+      "cowles_estimated_cfs": -86.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T10:15:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 161.0,
+      "cowles_estimated_cfs": -88.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T10:30:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 157.0,
+      "cowles_estimated_cfs": -84.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T10:45:00Z",
+      "dalton_cfs": 72.3,
+      "rio_mora_cfs": 159.0,
+      "cowles_estimated_cfs": -86.7
+    },
+    {
+      "timestamp_utc": "2026-12-10T11:00:00Z",
+      "dalton_cfs": 70.7,
+      "rio_mora_cfs": 157.0,
+      "cowles_estimated_cfs": -86.3
     }
   ],
   "station_ids": {
